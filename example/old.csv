@@ -1,0 +1,7 @@
+market,type,id,url
+CA,product,007,https://ca.example.org/wool
+GB,product,007,https://gb.example.org/wool
+GB,category,007,https://gb.example.org/knit
+GB,page,faq,https://gb.example.org/faq
+GB,product,008,https://gb.example.org/bag
+CA,page,sizes,https://ca.example.org/size
